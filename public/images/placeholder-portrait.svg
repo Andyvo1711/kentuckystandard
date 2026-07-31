@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Kentucky Standard portrait placeholder">
+  <rect width="800" height="1000" fill="#f5f0e6"/>
+  <polygon points="0,760 200,660 400,750 600,640 800,740 800,1000 0,1000" fill="#29483c" opacity="0.9"/>
+  <polygon points="0,840 220,760 440,830 660,750 800,820 800,1000 0,1000" fill="#172d27"/>
+  <text x="50" y="110" font-family="Georgia, serif" font-size="30" fill="#1e211f" opacity="0.7">KENTUCKY</text>
+  <text x="50" y="150" font-family="Georgia, serif" font-size="30" fill="#1e211f" opacity="0.7">STANDARD</text>
+</svg>

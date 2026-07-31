@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Kentucky Standard placeholder image">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172d27"/>
+      <stop offset="60%" stop-color="#22392f"/>
+      <stop offset="100%" stop-color="#172d27"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <polygon points="0,600 240,480 460,590 700,440 940,600 1200,470 1200,800 0,800" fill="#29483c"/>
+  <polygon points="0,680 260,580 520,670 780,560 1040,680 1200,610 1200,800 0,800" fill="#1e352c"/>
+  <line x1="0" y1="720" x2="1200" y2="720" stroke="#d8d2c5" stroke-width="2" opacity="0.25"/>
+  <circle cx="980" cy="170" r="60" fill="#f5f0e6" opacity="0.14"/>
+  <text x="60" y="740" font-family="Georgia, serif" font-size="40" fill="#f5f0e6" opacity="0.88">KENTUCKY STANDARD</text>
+</svg>

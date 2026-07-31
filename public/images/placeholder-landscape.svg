@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Kentucky Standard landscape placeholder">
+  <rect width="1200" height="800" fill="#f5f0e6"/>
+  <polygon points="0,600 240,480 460,590 700,440 940,600 1200,470 1200,800 0,800" fill="#29483c" opacity="0.9"/>
+  <polygon points="0,680 260,580 520,670 780,560 1040,680 1200,610 1200,800 0,800" fill="#172d27"/>
+  <text x="60" y="90" font-family="Georgia, serif" font-size="34" fill="#1e211f" opacity="0.7">KENTUCKY STANDARD</text>
+</svg>
