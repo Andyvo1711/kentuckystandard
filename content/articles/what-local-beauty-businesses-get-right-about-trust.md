@@ -7,7 +7,7 @@ author: "Renee Slone"
 authorRole: "Contributing Writer"
 category: "opinion"
 location: "Statewide"
-image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

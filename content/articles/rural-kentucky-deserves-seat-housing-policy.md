@@ -7,7 +7,7 @@ author: "Dana Fugate"
 authorRole: "Guest Columnist"
 category: "opinion"
 location: "Rural Kentucky"
-image: "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

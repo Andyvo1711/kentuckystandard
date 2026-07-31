@@ -6,7 +6,7 @@ date: "2026-06-17"
 author: "Sarah Boone, Travel Editor"
 category: "travel"
 location: "Bluegrass Region"
-image: "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1600&q=80"
 featured: true
 breaking: false
 tags:

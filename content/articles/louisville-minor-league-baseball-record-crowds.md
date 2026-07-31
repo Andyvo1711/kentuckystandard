@@ -6,7 +6,7 @@ date: "2026-07-03"
 author: "Kentucky Standard Staff"
 category: "sports"
 location: "Louisville"
-image: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&fit=crop&w=1600&q=80"
 breaking: false
 featured: false
 tags:

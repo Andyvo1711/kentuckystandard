@@ -6,7 +6,7 @@ date: "2026-07-07"
 author: "Kentucky Standard Staff"
 category: "technology"
 location: "Louisville"
-image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

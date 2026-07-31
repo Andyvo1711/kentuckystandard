@@ -6,7 +6,7 @@ date: "2026-06-29"
 author: "Kentucky Standard Staff"
 category: "politics"
 location: "Frankfort"
-image: "https://images.unsplash.com/photo-1454165833128-6d0803a02d31?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1523875194681-bedd468c58bf?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

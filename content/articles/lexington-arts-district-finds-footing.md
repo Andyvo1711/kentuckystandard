@@ -6,7 +6,7 @@ date: "2026-07-12"
 author: "Kentucky Standard Staff"
 category: "culture"
 location: "Lexington"
-image: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

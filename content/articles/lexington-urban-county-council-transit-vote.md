@@ -6,7 +6,7 @@ date: "2026-06-19"
 author: "Kentucky Standard Staff"
 category: "politics"
 location: "Lexington"
-image: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

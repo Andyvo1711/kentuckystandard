@@ -7,7 +7,7 @@ author: "Thomas Wren"
 authorRole: "Contributing Editor"
 category: "opinion"
 location: "Statewide"
-image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80"
 featured: true
 breaking: false
 tags:

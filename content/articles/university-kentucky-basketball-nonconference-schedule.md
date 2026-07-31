@@ -6,7 +6,7 @@ date: "2026-07-13"
 author: "Kentucky Standard Staff"
 category: "sports"
 location: "Lexington"
-image: "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

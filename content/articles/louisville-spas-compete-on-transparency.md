@@ -6,7 +6,7 @@ date: "2026-07-04"
 author: "Kentucky Standard Staff"
 category: "beauty-wellness"
 location: "Louisville"
-image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

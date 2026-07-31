@@ -6,7 +6,7 @@ date: "2026-06-16"
 author: "Kentucky Standard Staff"
 category: "food-culture"
 location: "Appalachian Kentucky"
-image: "https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

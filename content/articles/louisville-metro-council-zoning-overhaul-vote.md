@@ -6,7 +6,7 @@ date: "2026-07-09"
 author: "Kentucky Standard Staff"
 category: "politics"
 location: "Louisville"
-image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

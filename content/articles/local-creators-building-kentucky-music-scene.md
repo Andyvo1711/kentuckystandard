@@ -6,7 +6,7 @@ date: "2026-06-22"
 author: "Kentucky Standard Staff"
 category: "culture"
 location: "Bowling Green"
-image: "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1554797589-7241bb691973?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

@@ -6,7 +6,7 @@ date: "2026-07-27"
 author: "Kentucky Standard Staff"
 category: "technology"
 location: "Lexington"
-image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

@@ -6,7 +6,7 @@ date: "2026-06-28"
 author: "Kentucky Standard Staff"
 category: "business"
 location: "Owensboro"
-image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1541963463532-d68292c34b19?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

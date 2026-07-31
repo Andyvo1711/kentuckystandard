@@ -6,7 +6,7 @@ date: "2026-07-14"
 author: "Kentucky Standard Staff"
 category: "beauty-wellness"
 location: "Lexington"
-image: "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

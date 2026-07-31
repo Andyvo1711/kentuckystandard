@@ -6,7 +6,7 @@ date: "2026-07-28"
 author: "Derrick Combs, Business Reporter"
 category: "business"
 location: "Central Kentucky"
-image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=1600&q=80"
 featured: true
 breaking: false
 tags:

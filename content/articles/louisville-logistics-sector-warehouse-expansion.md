@@ -6,7 +6,7 @@ date: "2026-07-18"
 author: "Derrick Combs, Business Reporter"
 category: "business"
 location: "Louisville"
-image: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

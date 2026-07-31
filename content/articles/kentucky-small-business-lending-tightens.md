@@ -6,7 +6,7 @@ date: "2026-06-18"
 author: "Kentucky Standard Staff"
 category: "business"
 location: "Statewide"
-image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1567521464027-f127ff144326?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

@@ -6,7 +6,7 @@ date: "2026-06-20"
 author: "Kentucky Standard Staff"
 category: "kentucky"
 location: "Statewide"
-image: "https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

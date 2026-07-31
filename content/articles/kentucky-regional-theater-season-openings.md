@@ -6,7 +6,7 @@ date: "2026-07-02"
 author: "Kentucky Standard Staff"
 category: "culture"
 location: "Statewide"
-image: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

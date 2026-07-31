@@ -6,7 +6,7 @@ date: "2026-07-23"
 author: "Kentucky Standard Staff"
 category: "sports"
 location: "Statewide"
-image: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1600&q=80"
 featured: true
 breaking: false
 tags:

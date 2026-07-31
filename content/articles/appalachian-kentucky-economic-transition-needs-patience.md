@@ -7,7 +7,7 @@ author: "J. Marcum Wells"
 authorRole: "Contributing Editor"
 category: "opinion"
 location: "Appalachian Kentucky"
-image: "https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:

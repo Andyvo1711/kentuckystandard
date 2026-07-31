@@ -6,7 +6,7 @@ date: "2026-07-10"
 author: "Ellen Rourke, Bluegrass Correspondent"
 category: "kentucky"
 location: "Bluegrass Region"
-image: "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1600&q=80"
+image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=80"
 featured: false
 breaking: false
 tags:
