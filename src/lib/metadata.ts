@@ -8,7 +8,7 @@ export const SITE_TAGLINE = "Tradition in Motion.";
 export const SITE_DESCRIPTOR = "A Journal of the Commonwealth";
 
 export function getSiteUrl(): string {
-  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "http://localhost:3000").replace(/\/+$/, "");
+  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "https://www.kentuckystandard.cloud").replace(/\/+$/, "");
 }
 
 interface BuildMetadataOptions {
