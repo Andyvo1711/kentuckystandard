@@ -4,7 +4,7 @@ slug: "share-the-glow-with-a-go-nails-e-gift-card"
 excerpt: "Share a festive glow through beauty and self-care when the right wrapped gift is nowhere to be found."
 category: "business"
 date: "2026-12-17"
-image: "/images/go-nails-e-gift-card-b2c.jpg"
+image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
 tags: []
