@@ -16,6 +16,8 @@ Picking one for someone with everything takes a slightly different approach: giv
 
 The Go Nails E-Gift Card is a digital nail salon gift card that lets you do that.
 
+The festive season has a way of arriving quickly. Getting ideas in order now leaves more room to enjoy it.
+
 ## Where the Glow Begins
 
 A fresh set of nails or a favorite beauty ritual can leave a person comforted and cheerful.
