@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Turns Customer Generosity Into Nail Salon Growth"
 slug: "go-nails-e-gift-card-turns-customer-generosity-into-nail-salon-growth"
 excerpt: "When customers give salon gifts digitally, nail businesses can benefit through early payment, new introductions and more repeat visits."
 category: "business"
-date: "2026-11-23"
+date: "2026-03-05"
 image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
